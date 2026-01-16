@@ -1,0 +1,24 @@
+{
+  "name": "leethelp",
+  "version": "1.0.0",
+  "description": "LeetHelp is a Chrome extension + web dashboard that provides algorithmic hints, structured guidance, example test cases, and progress tracking for coding platforms like LeetCode.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.75.0",
+    "autoprefixer": "^10.4.21",
+    "next": "^15.5.5",
+    "postcss": "^8.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.14"
+  }
+}

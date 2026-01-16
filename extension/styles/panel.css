@@ -1,0 +1,23 @@
+#leethelp-panel{position:fixed;right:16px;bottom:16px;width:360px;max-height:70vh;background:#0b1220;color:#e5e7eb;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.35);display:flex;flex-direction:column;overflow:hidden;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto;transition:transform .2s ease,opacity .2s ease}
+#leethelp-panel.lh-minimized .lh-body{display:none}
+#leethelp-panel .lh-header{display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#0a0f1c;border-bottom:1px solid rgba(255,255,255,.08);cursor:default}
+#leethelp-panel .lh-header-right{display:flex;gap:6px}
+#leethelp-panel .lh-btn{background:#1f2937;color:#e5e7eb;border:0;border-radius:8px;padding:4px 8px;cursor:pointer}
+#leethelp-panel .lh-btn:hover{background:#374151}
+#leethelp-panel .lh-toolbar{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.06)}
+#leethelp-panel .lh-spacer{flex:1}
+#leethelp-panel .lh-btn-primary{background:#2563eb}
+#leethelp-panel .lh-btn-primary:hover{background:#1d4ed8}
+#leethelp-panel .lh-btn-secondary{background:#374151}
+#leethelp-panel .lh-refresh{background:#1f2937;color:#e5e7eb;border:0;border-radius:8px;padding:6px 10px;cursor:pointer}
+#leethelp-panel .lh-refresh:hover{background:#374151}
+#leethelp-panel .lh-body{padding:0;overflow:auto}
+#leethelp-panel .lh-status{padding:8px 10px;color:#9ca3af}
+#leethelp-panel .lh-hint{background:#0b1220;border:1px solid rgba(255,255,255,.08);border-radius:8px;padding:8px 10px;margin:10px}
+
+.lh-popup,.lh-options{background:#0b1220;color:#e5e7eb}
+.lh-popup .lh-popup-wrap,.lh-options .lh-options-wrap{min-width:280px; padding:12px}
+.lh-options label{display:flex;gap:8px;align-items:center;margin:10px 0}
+.lh-options input{flex:1;background:#111;color:#e5e7eb;border:1px solid #374151;border-radius:8px;padding:8px}
+.lh-options button{background:#2563eb;color:#fff;border:0;border-radius:8px;padding:8px 12px;cursor:pointer}
+.lh-options button:hover{background:#1d4ed8}

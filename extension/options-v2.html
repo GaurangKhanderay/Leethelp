@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>LeetHelp Options</title>
+		<link rel="stylesheet" href="styles/panel.css" />
+	</head>
+	<body class="lh-options">
+		<div class="lh-options-wrap">
+			<h1>LeetHelp Options</h1>
+			
+			<div class="lh-section">
+				<h2>AI Configuration</h2>
+				<label>
+					<span>Gemini API Key</span>
+					<input id="apiKey" type="password" placeholder="Enter your Gemini API key" />
+					<small>Get your key from <a href="https://aistudio.google.com/app/apikey" target="_blank">Google AI Studio</a></small>
+				</label>
+			</div>
+
+			<div class="lh-section">
+				<h2>Backend Connection</h2>
+				<label>
+					<span>Dashboard URL</span>
+					<input id="dashboardUrl" type="url" placeholder="https://your-dashboard.vercel.app" />
+					<small>Your LeetHelp dashboard URL for data sync</small>
+				</label>
+				
+				<label>
+					<span>Connection Code</span>
+					<div class="lh-connection">
+						<input id="connectionCode" type="text" placeholder="Enter code from dashboard" />
+						<button id="connectBackend" class="lh-btn-primary">Connect</button>
+					</div>
+					<small>Get this code from the "Connect Extension" button on your dashboard</small>
+				</label>
+				
+				<div id="connectionStatus" class="lh-status"></div>
+			</div>
+
+			<div class="lh-section">
+				<h2>Data Management</h2>
+				<div class="lh-actions">
+					<button id="exportData" class="lh-btn-secondary">Export Local Data</button>
+					<button id="clearData" class="lh-btn-danger">Clear All Data</button>
+				</div>
+			</div>
+
+			<button id="save" class="lh-save-btn">Save Settings</button>
+			<div id="status" class="lh-status"></div>
+		</div>
+		<script src="options-v2.js"></script>
+	</body>
+</html>

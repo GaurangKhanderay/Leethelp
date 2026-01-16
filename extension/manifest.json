@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "LeetHelp",
+  "version": "0.1.0",
+  "description": "Algorithmic hints, examples, and progress tracking while solving coding problems.",
+  "action": {
+    "default_title": "LeetHelp",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icons/logo.png",
+    "48": "icons/logo.png",
+    "128": "icons/logo.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://leetcode.com/*",
+    "https://*.leetcode.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://leetcode.com/problems/*"
+      ],
+      "js": ["contentScript.js"],
+      "css": ["styles/panel.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html"
+}
